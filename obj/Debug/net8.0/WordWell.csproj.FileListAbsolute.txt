@@ -1,0 +1,8 @@
+C:\Users\DELL\source\repos\WordWell\WordWell\obj\Debug\net8.0\WordWell.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\WordWell\WordWell\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\DELL\source\repos\WordWell\WordWell\obj\Debug\net8.0\WordWell.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\WordWell\WordWell\obj\Debug\net8.0\WordWell.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\WordWell\WordWell\obj\Debug\net8.0\WordWell.AssemblyInfo.cs
+C:\Users\DELL\source\repos\WordWell\WordWell\obj\Debug\net8.0\WordWell.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\WordWell\WordWell\obj\Debug\net8.0\WordWell.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\DELL\source\repos\WordWell\WordWell\obj\Debug\net8.0\WordWell.MvcApplicationPartsAssemblyInfo.cache

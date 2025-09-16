@@ -1,0 +1,8 @@
+C:\Users\DELL\source\repos\WordWell\WordWell\WordWell.Tests\bin\Debug\net8.0\.msCoverageSourceRootsMapping_WordWell.Tests
+C:\Users\DELL\source\repos\WordWell\WordWell\WordWell.Tests\bin\Debug\net8.0\CoverletSourceRootsMapping_WordWell.Tests
+C:\Users\DELL\source\repos\WordWell\WordWell\WordWell.Tests\obj\Debug\net8.0\WordWell.Tests.csproj.AssemblyReference.cache
+C:\Users\DELL\source\repos\WordWell\WordWell\WordWell.Tests\obj\Debug\net8.0\MvcTestingAppManifest.json
+C:\Users\DELL\source\repos\WordWell\WordWell\WordWell.Tests\obj\Debug\net8.0\WordWell.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\WordWell\WordWell\WordWell.Tests\obj\Debug\net8.0\WordWell.Tests.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\WordWell\WordWell\WordWell.Tests\obj\Debug\net8.0\WordWell.Tests.AssemblyInfo.cs
+C:\Users\DELL\source\repos\WordWell\WordWell\WordWell.Tests\obj\Debug\net8.0\WordWell.Tests.csproj.CoreCompileInputs.cache
